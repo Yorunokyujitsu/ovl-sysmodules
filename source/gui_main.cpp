@@ -320,8 +320,16 @@ GuiMain::GuiMain() {
                             if (!exited) {
                                 // IPC unavailable, rejected, or timed out — state is
                                 // unchanged. Fire a notification so the user knows.
-                                if (tsl::notification)
-                                    tsl::notification->showNow(ult::NOTIFY_HEADER + "Shutdown IPC has failed.", 22);
+                                if (tsl::notification) {
+                                    std::string message = "Shutdown IPC has failed.";
+                                    {
+                                        std::shared_lock<std::shared_mutex> lock(tsl::gfx::s_translationCacheMutex);
+                                        const auto it = ult::translationCache.find(message);
+                                        if (it != ult::translationCache.end())
+                                            message = it->second;
+                                    }
+                                    tsl::notification->showNow(ult::NOTIFY_HEADER + message, 22);
+                                }
                             }
                             // If exited == true, update() will flip the label to "Off"
                             // on the next tick — no manual setValue needed.

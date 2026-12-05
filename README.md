@@ -35,6 +35,17 @@
 
 ---
 
+## Localization and personal builds
+
+Extract the release ZIP to the SD card root. Language overrides are loaded from
+`config/sys-modules/lang/<language>.json` using the existing Ultrahand language setting.
+Supported languages: de, en, es, fr, it, ja, ko, nl, pt, ru, zh-hans, zh-hant.
+Module names remain as supplied by toolbox.json. Shared RAM labels use Ultrahand's
+existing language settings. The manual Actions workflow updates the configured
+libultrahand remote, builds the overlay and publishes a ZIP with language files.
+
+---
+
 ## Navigation
 
 | Input | Action |

@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "系统模块",
+  "No sysmodules found!": "未找到系统模块！",
+  "Scan failed!": "扫描失败！",
+  "Dynamic   Auto Start   Toggle": "动态   自动启动   切换",
+  " These sysmodules can be toggled at any time.": " 可随时启用或禁用这些模块。",
+  "Static   Auto Start": "静态   自动启动",
+  " These sysmodules need a reboot to work.": " 这些模块需要重启才能生效。",
+  "Shutdown IPC has failed.": "通过 IPC 停止失败。"
+}

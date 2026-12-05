@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "系統模組",
+  "No sysmodules found!": "找不到系統模組！",
+  "Scan failed!": "掃描失敗！",
+  "Dynamic   Auto Start   Toggle": "動態   自動啟動   切換",
+  " These sysmodules can be toggled at any time.": " 可隨時啟用或停用這些模組。",
+  "Static   Auto Start": "靜態   自動啟動",
+  " These sysmodules need a reboot to work.": " 這些模組需要重新啟動才能生效。",
+  "Shutdown IPC has failed.": "透過 IPC 停止失敗。"
+}

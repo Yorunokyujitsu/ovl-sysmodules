@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "Системные модули",
+  "No sysmodules found!": "Системные модули не найдены!",
+  "Scan failed!": "Ошибка поиска!",
+  "Dynamic   Auto Start   Toggle": "Динамич.   Автозапуск   Перекл.",
+  " These sysmodules can be toggled at any time.": " Можно включать и выключать в любое время.",
+  "Static   Auto Start": "Статич.   Автозапуск",
+  " These sysmodules need a reboot to work.": " Требуется перезагрузка.",
+  "Shutdown IPC has failed.": "Не удалось завершить через IPC."
+}
