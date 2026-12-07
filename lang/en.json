@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "Sysmodules",
+  "No sysmodules found!": "No sysmodules found!",
+  "Scan failed!": "Scan failed!",
+  "Dynamic   Auto Start   Toggle": "Dynamic   Auto Start   Toggle",
+  " These sysmodules can be toggled at any time.": " These sysmodules can be toggled at any time.",
+  "Static   Auto Start": "Static   Auto Start",
+  " These sysmodules need a reboot to work.": " These sysmodules need a reboot to work.",
+  "Shutdown IPC has failed.": "Shutdown IPC has failed."
+}

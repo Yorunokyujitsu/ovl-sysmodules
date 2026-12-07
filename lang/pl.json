@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "Moduły systemowe",
+  "No sysmodules found!": "Nie znaleziono modułów systemowych!",
+  "Scan failed!": "Skanowanie nie powiodło się!",
+  "Dynamic   Auto Start   Toggle": "Dynamiczne   Autostart   Przełącz",
+  " These sysmodules can be toggled at any time.": " Te moduły można przełączać w dowolnym momencie.",
+  "Static   Auto Start": "Statyczne   Autostart",
+  " These sysmodules need a reboot to work.": " Te moduły wymagają ponownego uruchomienia.",
+  "Shutdown IPC has failed.": "Zakończenie przez IPC nie powiodło się."
+}

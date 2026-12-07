@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "Systeemmodules",
+  "No sysmodules found!": "Geen systeemmodules gevonden!",
+  "Scan failed!": "Zoeken mislukt!",
+  "Dynamic   Auto Start   Toggle": "Dynamisch   Auto-start   Schakelen",
+  " These sysmodules can be toggled at any time.": " Op elk moment in- of uitschakelbaar.",
+  "Static   Auto Start": "Statisch   Auto-start",
+  " These sysmodules need a reboot to work.": " Herstart vereist.",
+  "Shutdown IPC has failed.": "Stoppen via IPC mislukt."
+}

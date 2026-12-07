@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "시스템 모듈",
+  "No sysmodules found!": "시스템 모듈 없음!",
+  "Scan failed!": "스캔 실패!",
+  "Dynamic   Auto Start   Toggle": "동적 모듈 자동 시작 전환",
+  " These sysmodules can be toggled at any time.": "  재부팅 없이 상시 전환 가능합니다",
+  "Static   Auto Start": "정적 모듈 자동 시작",
+  " These sysmodules need a reboot to work.": "  변동 사항은 재부팅 후에 적용됩니다",
+  "Shutdown IPC has failed.": "IPC 종료 실패!"
+}

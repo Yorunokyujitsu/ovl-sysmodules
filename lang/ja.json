@@ -1,0 +1,10 @@
+{
+  "Sysmodules": "システムモジュール",
+  "No sysmodules found!": "システムモジュールが見つかりません！",
+  "Scan failed!": "検索に失敗しました！",
+  "Dynamic   Auto Start   Toggle": "動的   自動起動   切替",
+  " These sysmodules can be toggled at any time.": " いつでも有効・無効を切り替えられます。",
+  "Static   Auto Start": "静的   自動起動",
+  " These sysmodules need a reboot to work.": " 動作には再起動が必要です。",
+  "Shutdown IPC has failed.": "IPCによる停止に失敗しました。"
+}
